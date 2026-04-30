@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get in touch with Crockery. Contact us for inquiries about our premium tableware, hospitality solutions, or to schedule a showroom visit.">
+  <title>Contact Us | Let's Set the Perfect Table Together</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="navbar__container">
+      <a href="index.html" class="navbar__logo">CROCKERY</a>
+
+      <nav class="navbar__menu">
+        <a href="index.html" class="navbar__link">Home</a>
+        <a href="collections.html" class="navbar__link">Collections</a>
+        <a href="dinnerware.html" class="navbar__link">Dinnerware</a>
+        <a href="serveware.html" class="navbar__link">Serveware</a>
+        <a href="hospitality.html" class="navbar__link">Hospitality</a>
+        <a href="about.html" class="navbar__link">About Us</a>
+        <a href="contact.html" class="navbar__link active">Contact</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <button class="navbar__search" aria-label="Search">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        </button>
+        <div class="navbar__toggle" id="navbarToggle">
+          <span class="navbar__toggle-bar"></span>
+          <span class="navbar__toggle-bar"></span>
+          <span class="navbar__toggle-bar"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="navbar__mobile" id="navbarMobile">
+      <a href="index.html" class="navbar__mobile-link">Home</a>
+      <a href="collections.html" class="navbar__mobile-link">Collections</a>
+      <a href="dinnerware.html" class="navbar__mobile-link">Dinnerware</a>
+      <a href="serveware.html" class="navbar__mobile-link">Serveware</a>
+      <a href="hospitality.html" class="navbar__mobile-link">Hospitality</a>
+      <a href="about.html" class="navbar__mobile-link">About Us</a>
+      <a href="contact.html" class="navbar__mobile-link">Contact</a>
+      <div class="navbar__mobile-actions">
+        <button class="btn btn--outline">Sign In</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="breadcrumb__separator">/</span>
+        <span>Contact Us</span>
+      </div>
+      <h1 class="page-header__title heading-xl">Let's Set the Perfect Table Together</h1>
+      <p class="page-header__subtitle text-lead">
+        We're here to help you create beautiful dining experiences. Reach out and let's start a conversation.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-2" style="gap: var(--space-2xl); align-items: start;">
+        <!-- Contact Form -->
+        <div class="animate--fade-in">
+          <h2 class="heading-lg mb-lg">Send Us a Message</h2>
+          <form id="contactForm">
+            <div class="grid grid-2" style="gap: var(--space-md);">
+              <div class="form-group">
+                <label class="form-label" for="firstName">First Name *</label>
+                <input type="text" id="firstName" class="form-input" placeholder="John" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="lastName">Last Name *</label>
+                <input type="text" id="lastName" class="form-input" placeholder="Doe" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="email">Email Address *</label>
+              <input type="email" id="email" class="form-input" placeholder="john@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="phone">Phone Number</label>
+              <input type="tel" id="phone" class="form-input" placeholder="+1 (555) 123-4567">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="subject">I'm interested in... *</label>
+              <select id="subject" class="form-select" required>
+                <option value="">Select a topic</option>
+                <option value="general">General Inquiry</option>
+                <option value="order">Order Status</option>
+                <option value="product">Product Question</option>
+                <option value="wholesale">Wholesale / Hospitality</option>
+                <option value="returns">Returns & Exchanges</option>
+                <option value="feedback">Feedback</option>
+                <option value="press">Press / Media</option>
+                <option value="careers">Career Opportunities</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="message">Your Message *</label>
+              <textarea id="message" class="form-textarea" rows="6" placeholder="How can we help you?" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--large" style="width: 100%;">Send Your Inquiry</button>
+          </form>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="animate--fade-in-up" style="animation-delay: 0.2s;">
+          <h2 class="heading-lg mb-lg">Get in Touch</h2>
+
+          <div class="mb-lg">
+            <div class="flex items-center" style="gap: var(--space-md); margin-bottom: var(--space-md);">
+              <div style="width: 56px; height: 56px; border-radius: var(--radius-full); background-color: var(--color-gold-subtle); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--color-gold)" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <p class="text-gold" style="font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 4px;">Call Us</p>
+                <p style="font-size: 1.125rem; font-weight: 500;">+1 (555) 123-4567</p>
+                <p class="text-muted" style="font-size: 0.875rem;">Mon-Fri, 9am - 6pm EST</p>
+              </div>
+            </div>
+
+            <div class="flex items-center" style="gap: var(--space-md); margin-bottom: var(--space-md);">
+              <div style="width: 56px; height: 56px; border-radius: var(--radius-full); background-color: var(--color-gold-subtle); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--color-gold)" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2 6"/></svg>
+              </div>
+              <div>
+                <p class="text-gold" style="font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 4px;">Email Us</p>
+                <p style="font-size: 1.125rem; font-weight: 500;">hello@crockery.com</p>
+                <p class="text-muted" style="font-size: 0.875rem;">We respond within 24 hours</p>
+              </div>
+            </div>
+
+            <div class="flex items-center" style="gap: var(--space-md); margin-bottom: var(--space-md);">
+              <div style="width: 56px; height: 56px; border-radius: var(--radius-full); background-color: var(--color-gold-subtle); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--color-gold)" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              </div>
+              <div>
+                <p class="text-gold" style="font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 4px;">WhatsApp</p>
+                <p style="font-size: 1.125rem; font-weight: 500;">+1 (555) 123-4567</p>
+                <p class="text-muted" style="font-size: 0.875rem;">Quick responses for inquiries</p>
+              </div>
+            </div>
+
+            <div class="flex items-center" style="gap: var(--space-md);">
+              <div style="width: 56px; height: 56px; border-radius: var(--radius-full); background-color: var(--color-gold-subtle); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--color-gold)" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <p class="text-gold" style="font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 4px;">Visit Our Showroom</p>
+                <p style="font-size: 1.125rem; font-weight: 500;">123 Artisan Way</p>
+                <p style="font-size: 1.125rem; font-weight: 500;">Brooklyn, NY 11201</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Showroom Hours -->
+          <div class="section--beige" style="padding: var(--space-lg); border-radius: var(--radius-lg); margin-top: var(--space-lg);">
+            <h3 class="heading-sm mb-md">Showroom Hours</h3>
+            <div style="line-height: 1.8;">
+              <div class="flex justify-between" style="margin-bottom: var(--space-xs);">
+                <span>Monday - Friday</span>
+                <span style="font-weight: 500;">10:00 AM - 7:00 PM</span>
+              </div>
+              <div class="flex justify-between" style="margin-bottom: var(--space-xs);">
+                <span>Saturday</span>
+                <span style="font-weight: 500;">11:00 AM - 6:00 PM</span>
+              </div>
+              <div class="flex justify-between">
+                <span>Sunday</span>
+                <span style="font-weight: 500;">12:00 PM - 5:00 PM</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- WhatsApp CTA Button -->
+          <a href="https://wa.me/15551234567?text=Hello!%20I'm%20interested%20in%20Crockery's%20tableware.%20Please%20help%20me%20with..." target="_blank" class="btn btn--gold btn--large" style="width: 100%; margin-top: var(--space-md); display: flex; align-items: center; justify-content: center; gap: var(--space-sm);">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            Chat on WhatsApp
+          </a>
+
+          <!-- Showroom Image -->
+          <div style="margin-top: var(--space-lg); border-radius: var(--radius-lg); overflow: hidden;">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80" alt="Premium showroom with elegant ceramic tableware display" style="width: 100%; height: 300px; object-fit: cover;">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section section--alt">
+    <div class="container container--narrow">
+      <div class="section-divider">
+        <h2 class="section-divider__title heading-lg">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="mt-xl">
+        <div class="form-group">
+          <h3 style="font-family: var(--font-serif); font-size: 1.125rem; margin-bottom: var(--space-sm);">How quickly will you respond to my inquiry?</h3>
+          <p class="text-muted">We strive to respond to all inquiries within 24 hours. For urgent matters, please call us directly or use WhatsApp for faster response.</p>
+        </div>
+
+        <div class="form-group">
+          <h3 style="font-family: var(--font-serif); font-size: 1.125rem; margin-bottom: var(--space-sm);">Do you offer showroom appointments?</h3>
+          <p class="text-muted">Yes! We welcome you to visit our Brooklyn showroom during our regular hours. For personalized service, we recommend scheduling an appointment so we can dedicate time to your needs.</p>
+        </div>
+
+        <div class="form-group">
+          <h3 style="font-family: var(--font-serif); font-size: 1.125rem; margin-bottom: var(--space-sm);">Can I discuss a custom or bulk order?</h3>
+          <p class="text-muted">Absolutely. Use the form above and select "Wholesale / Hospitality" as your subject, or call us directly. Our team specializes in custom solutions for hotels, restaurants, and events.</p>
+        </div>
+
+        <div class="form-group">
+          <h3 style="font-family: var(--font-serif); font-size: 1.125rem; margin-bottom: var(--space-sm);">What's the best way to reach you for press inquiries?</h3>
+          <p class="text-muted">For press, media, or brand partnership questions, please email press@crockery.com or call +1 (555) 123-4567 ext. 101.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-divider">
+        <h2 class="section-divider__title heading-lg">Find Us</h2>
+      </div>
+
+      <div style="height: 400px; border-radius: var(--radius-xl); overflow: hidden; background: var(--color-beige); display: flex; align-items: center; justify-content: center; margin-top: var(--space-lg); position: relative;">
+        <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1200&q=80" alt="Elegant consultation desk in premium showroom" style="width: 100%; height: 100%; object-fit: cover;">
+        <div style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.3) 50%, rgba(0,0,0,0.1) 100%); display: flex; flex-direction: column; align-items: center; justify-content: center; color: white; padding: var(--space-xl);">
+          <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" style="margin: 0 auto var(--space-md);"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+          <p style="font-size: 1.125rem; margin-bottom: var(--space-sm); font-weight: 500;">123 Artisan Way, Brooklyn, NY 11201</p>
+          <a href="https://maps.google.com" target="_blank" class="btn btn--outline btn--small mt-md" style="border-color: white; color: white;">Get Directions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <p class="footer__logo">CROCKERY</p>
+          <p class="footer__tagline">
+            Crafting timeless tableware that elevates everyday dining into extraordinary experiences.
+          </p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="Pinterest">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.25 2.64 7.87 6.35 9.34-.09-.78-.17-1.98.04-2.84.19-.78 1.22-5.18 1.22-5.18s-.31-.62-.31-1.54c0-1.44.84-2.52 1.88-2.52.89 0 1.32.67 1.32 1.46 0 .89-.57 2.32-.86 3.61-.25 1.1.52 1.99 1.54 1.99 1.85 0 3.27-1.95 3.27-4.77 0-2.49-1.79-4.24-4.34-4.24-2.95 0-4.68 2.21-4.68 4.5 0 .89.34 1.85.76 2.37.08.1.1.18.07.28-.08.31-.26 1.03-.29 1.17-.05.19-.16.23-.36.14-1.4-.64-2.27-2.66-2.27-4.29 0-3.53 2.57-6.77 7.4-6.77 3.87 0 6.88 2.76 6.88 6.45 0 3.84-2.42 6.94-5.78 6.94-1.13 0-2.19-.58-2.55-1.27l-.69 2.62c-.25.98-.94 2.21-1.4 2.96 1.04.32 2.14.49 3.28.49 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__title">Shop</h4>
+          <ul class="footer__links">
+            <li><a href="dinnerware.html">Dinnerware</a></li>
+            <li><a href="serveware.html">Serveware</a></li>
+            <li><a href="hospitality.html">Hospitality</a></li>
+            <li><a href="collections.html">All Collections</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__title">Company</h4>
+          <ul class="footer__links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__title">Support</h4>
+          <ul class="footer__links">
+            <li><a href="#">Shipping & Returns</a></li>
+            <li><a href="#">Care Guidelines</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Track Order</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2025 Crockery. All rights reserved. Crafted with love.</p>
+        <div class="footer__legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Settings</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+  <!-- Contact Form Styling & Validation -->
+  <style>
+    /* Enhanced Form Styling */
+    .form-input, .form-select, .form-textarea {
+      background-color: #fff;
+      border: 1px solid rgba(0, 0, 0, 0.1);
+      border-radius: var(--radius-sm);
+      padding: 1rem;
+      font-size: 1rem;
+      transition: all var(--transition-fast);
+    }
+
+    .form-input:focus, .form-select:focus, .form-textarea:focus {
+      outline: none;
+      border-color: var(--color-gold);
+      box-shadow: 0 0 0 3px var(--color-gold-subtle);
+    }
+
+    .form-label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-size: 0.875rem;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--color-charcoal);
+    }
+
+    /* Large CTA Buttons */
+    .btn--large {
+      padding: 1rem 2.5rem;
+      font-size: 1rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+    }
+
+    /* WhatsApp Button */
+    a[href^="https://wa.me"] {
+      background-color: #25D366;
+      color: white;
+      transition: all var(--transition-base);
+    }
+
+    a[href^="https://wa.me"]:hover {
+      background-color: #20BD59;
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* Showroom Hours Card */
+    .section--beige {
+      background-color: var(--color-beige);
+    }
+
+    /* Contact Icon Circles */
+    .contact-icon-circle {
+      width: 56px;
+      height: 56px;
+      border-radius: var(--radius-full);
+      background-color: var(--color-gold-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-icon-circle svg {
+      width: 24px;
+      height: 24px;
+      stroke: var(--color-gold);
+    }
+
+    @media (max-width: 768px) {
+      .grid-2 {
+        grid-template-columns: 1fr;
+        gap: var(--space-xl);
+      }
+    }
+  </style>
+
+  <script>
+    // Enhanced Form Handler
+    document.addEventListener('DOMContentLoaded', () => {
+      const contactForm = document.getElementById('contactForm');
+
+      if (contactForm) {
+        contactForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+
+          const formData = new FormData(contactForm);
+          const data = Object.fromEntries(formData);
+
+          // Validation
+          if (!validateForm(data)) {
+            return;
+          }
+
+          // Show success with enhanced message
+          const submitBtn = contactForm.querySelector('button[type="submit"]');
+          const originalText = submitBtn.textContent;
+          submitBtn.textContent = 'Sending...';
+          submitBtn.disabled = true;
+
+          setTimeout(() => {
+            showSuccessMessage();
+            contactForm.reset();
+            submitBtn.textContent = originalText;
+            submitBtn.disabled = false;
+          }, 1500);
+        });
+      }
+
+      function validateForm(data) {
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (!data.firstName || data.firstName.trim().length < 2) {
+          showNotification('Please enter a valid first name', 'error');
+          return false;
+        }
+
+        if (!data.lastName || data.lastName.trim().length < 2) {
+          showNotification('Please enter a valid last name', 'error');
+          return false;
+        }
+
+        if (!data.email || !emailRegex.test(data.email)) {
+          showNotification('Please enter a valid email address', 'error');
+          return false;
+        }
+
+        if (!data.subject) {
+          showNotification('Please select a subject', 'error');
+          return false;
+        }
+
+        if (!data.message || data.message.trim().length < 10) {
+          showNotification('Please enter a message (at least 10 characters)', 'error');
+          return false;
+        }
+
+        return true;
+      }
+
+      function showSuccessMessage() {
+        // Create success notification
+        const notification = document.createElement('div');
+        notification.style.cssText = `
+          position: fixed;
+          top: 100px;
+          left: 50%;
+          transform: translateX(-50%);
+          background: var(--color-charcoal);
+          color: white;
+          padding: 1.5rem 2rem;
+          border-radius: var(--radius-md);
+          box-shadow: var(--shadow-xl);
+          z-index: 9999;
+          animation: slideInDown 0.5s ease;
+          font-family: var(--font-sans);
+          text-align: center;
+          max-width: 90%;
+        `;
+        notification.innerHTML = `
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--color-gold)" stroke-width="2" style="margin: 0 auto 0.5rem; display: block;">
+            <polyline points="20 6 9 17 4 12"/>
+          </svg>
+          <p style="margin: 0; font-size: 1rem;">Thank you! Your message has been sent successfully. We'll be in touch soon.</p>
+        `;
+        document.body.appendChild(notification);
+
+        setTimeout(() => {
+          notification.style.animation = 'fadeOut 0.5s ease forwards';
+          setTimeout(() => notification.remove(), 500);
+        }, 4000);
+      }
+
+      // WhatsApp link enhancement
+      const waButton = document.querySelector('a[href^="https://wa.me"]');
+      if (waButton) {
+        waButton.addEventListener('click', (e) => {
+          // Track WhatsApp clicks if needed
+          console.log('WhatsApp contact initiated');
+        });
+      }
+    });
+  </script>
+</body>
+</html>

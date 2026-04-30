@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover elegant, handcrafted crockery crafted for memorable dining. Premium dinnerware, serveware, and hospitality collections to elevate every table.">
+  <title>Crockery | Elegant Crockery Crafted for Memorable Dining</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="navbar__container">
+      <a href="index.html" class="navbar__logo">CROCKERY</a>
+
+      <nav class="navbar__menu">
+        <a href="index.html" class="navbar__link active">Home</a>
+        <a href="collections.html" class="navbar__link">Collections</a>
+        <a href="dinnerware.html" class="navbar__link">Dinnerware</a>
+        <a href="serveware.html" class="navbar__link">Serveware</a>
+        <a href="hospitality.html" class="navbar__link">Hospitality</a>
+        <a href="about.html" class="navbar__link">About Us</a>
+        <a href="contact.html" class="navbar__link">Contact</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <button class="navbar__search" aria-label="Search">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        </button>
+        <div class="navbar__toggle" id="navbarToggle">
+          <span class="navbar__toggle-bar"></span>
+          <span class="navbar__toggle-bar"></span>
+          <span class="navbar__toggle-bar"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="navbar__mobile" id="navbarMobile">
+      <a href="index.html" class="navbar__mobile-link">Home</a>
+      <a href="collections.html" class="navbar__mobile-link">Collections</a>
+      <a href="dinnerware.html" class="navbar__mobile-link">Dinnerware</a>
+      <a href="serveware.html" class="navbar__mobile-link">Serveware</a>
+      <a href="hospitality.html" class="navbar__mobile-link">Hospitality</a>
+      <a href="about.html" class="navbar__mobile-link">About Us</a>
+      <a href="contact.html" class="navbar__mobile-link">Contact</a>
+      <div class="navbar__mobile-actions">
+        <button class="btn btn--outline">Sign In</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+      <div class="hero__background">
+        <img src="https://images.unsplash.com/photo-1603199506016-b9a594b593c0?auto=format&fit=crop&w=1200&q=80" alt="Luxury dining table setup with premium ceramic dinnerware and elegant table setting">
+      </div>
+      <div class="hero__content animate--fade-in-up">
+        <p class="hero__subtitle">Crafted for Memorable Dining</p>
+        <h1 class="hero__title heading-xl">Elegant Crockery<br>Crafted for Memorable Dining</h1>
+        <p class="hero__description text-lead">
+          Premium ceramic dinnerware, serveware, and hospitality collections designed to elevate every table. As a trusted crockery supplier, we create modern dinner sets that blend artistry with functionality.
+        </p>
+        <div class="hero__actions" style="gap: 16px;">
+          <a href="collections.html" class="btn btn--primary btn--large">Shop Collections</a>
+          <a href="#best-sellers" class="btn btn--outline btn--large">View Best Sellers</a>
+        </div>
+      </div>
+     <a href="#featured-collections" class="hero__scroll" aria-label="Scroll to featured collections">
+       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+         <path d="M12 5v14M5 12l7 7 7-7"/>
+       </svg>
+     </a>
+   </section>
+
+   <!-- Featured Collections -->
+   <section id="featured-collections" class="section section--alt">
+     <div class="container">
+       <div class="section-divider animate--fade-in">
+         <h2 class="section-divider__title heading-lg">Featured Collections</h2>
+         <p class="section-divider__subtitle text-lead">
+           Explore our carefully curated ranges designed to elevate your dining moments
+         </p>
+       </div>
+
+       <div class="grid grid-3 mt-xl">
+         <div class="category-card animate--fade-in-up">
+           <div class="category-card__image">
+             <img src="https://images.unsplash.com/photo-1516684669134-de6f7c473a2a?auto=format&fit=crop&w=1200&q=80" alt="Elegant ceramic plates and bowls arranged in premium dinnerware collection">
+           </div>
+          <div class="category-card__overlay"></div>
+          <div class="category-card__content">
+            <h3 class="category-card__title">Dinnerware</h3>
+            <p class="category-card__count">48 Products</p>
+            <a href="dinnerware.html" class="btn btn--outline btn--small" style="margin-top: 1rem; border-color: white; color: white;">Shop Dinnerware</a>
+          </div>
+        </div>
+
+         <div class="category-card animate--fade-in-up" style="animation-delay: 0.1s;">
+           <div class="category-card__image">
+             <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=1200&q=80" alt="Premium serveware collection with decorative serving platters and elegant bowls">
+           </div>
+           <div class="category-card__overlay"></div>
+           <div class="category-card__content">
+             <h3 class="category-card__title">Serveware</h3>
+            <p class="category-card__count">36 Products</p>
+            <a href="serveware.html" class="btn btn--outline btn--small" style="margin-top: 1rem; border-color: white; color: white;">Shop Serveware</a>
+          </div>
+        </div>
+
+         <div class="category-card animate--fade-in-up" style="animation-delay: 0.2s;">
+           <div class="category-card__image">
+             <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=1200&q=80" alt="Professional hotel hospitality crockery for restaurants and premium venues">
+           </div>
+           <div class="category-card__overlay"></div>
+           <div class="category-card__content">
+             <h3 class="category-card__title">Hospitality</h3>
+            <p class="category-card__count">24 Products</p>
+            <a href="hospitality.html" class="btn btn--outline btn--small" style="margin-top: 1rem; border-color: white; color: white;">Request Quote</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    </section>
+
+    <!-- Why Choose Us -->
+   <section class="section">
+     <div class="container">
+       <div class="section-divider">
+         <h2 class="section-divider__title heading-lg">Why Choose Crockery</h2>
+         <p class="section-divider__subtitle text-lead">
+           Experience the difference that passion, precision, and heritage make
+         </p>
+       </div>
+
+       <div class="services-grid mt-xl">
+         <div class="service-card animate--fade-in-up">
+           <div class="service-card__icon">
+             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+           </div>
+           <h3 class="service-card__title">Uncompromising Quality</h3>
+           <p class="service-card__description">Every piece is hand inspected by master artisans to ensure it meets our exacting standards of excellence.</p>
+         </div>
+
+         <div class="service-card animate--fade-in-up" style="animation-delay: 0.1s;">
+           <div class="service-card__icon">
+             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+           </div>
+           <h3 class="service-card__title">Timeless Design</h3>
+           <p class="service-card__description">Our collections blend classic aesthetics with modern sensibilities, creating pieces you'll cherish for generations.</p>
+         </div>
+
+         <div class="service-card animate--fade-in-up" style="animation-delay: 0.2s;">
+           <div class="service-card__icon">
+             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+           </div>
+           <h3 class="service-card__title">Sustainable Practices</h3>
+           <p class="service-card__description">We're committed to eco-friendly production methods and responsibly sourced materials from day one.</p>
+         </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About/Keyword Section -->
+    <section class="section section--beige">
+      <div class="container">
+        <div class="section-divider">
+          <h2 class="section-divider__title heading-lg">Premium Crockery for Every Occasion</h2>
+          <p class="section-divider__subtitle text-lead">
+            From intimate family dinners to grand hotel events, our ceramic dinnerware and serveware bring elegance to every gathering.
+          </p>
+        </div>
+        <div class="grid grid-2 mt-xl" style="gap: var(--space-xl); align-items: center;">
+          <div>
+            <p class="mb-md">
+              At Crockery, we craft modern dinner sets that balance timeless design with everyday durability. Each piece of our premium crockery is designed to withstand the test of time while adding beauty to your table.
+            </p>
+            <p>
+              Whether you're looking for a complete dinnerware collection for your home or seeking a reliable hotel crockery supplier for your hospitality business, we deliver exceptional quality with every order. Our serveware collections are thoughtfully designed to showcase your culinary creations, while our dinnerware ranges offer versatility for any dining experience.
+            </p>
+          </div>
+          <div>
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80" alt="Premium ceramic dinnerware and serveware arranged on elegant dining table" style="border-radius: 16px; width: 100%; height: 450px; object-fit: cover; box-shadow: var(--shadow-lg);">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hospitality Solutions -->
+   <section class="section section--beige">
+     <div class="container">
+       <div class="about__grid">
+         <div class="animate--fade-in">
+           <p class="text-gold" style="font-size: 0.875rem; letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: var(--space-sm);">Hospitality Solutions</p>
+           <h2 class="heading-lg mb-lg">Elevate Your Guest Experience</h2>
+           <p class="text-lead mb-md">
+             From boutique hotels to fine dining restaurants, our professional tableware is designed to withstand the demands of high-volume service while maintaining exceptional elegance.
+           </p>
+           <p class="mb-md">
+             We partner with hospitality leaders worldwide to create cohesive dining experiences that leave lasting impressions. Our commercial-grade collections offer durability without compromising on aesthetics.
+           </p>
+           <a href="hospitality.html" class="btn btn--primary btn--large">Get Hospitality Quote</a>
+         </div>
+          <div class="animate--fade-in-up" style="animation-delay: 0.2s;">
+            <img src="https://images.unsplash.com/photo-1516684669134-de6f7c473a2a?auto=format&fit=crop&w=1200&q=80" alt="Elegant restaurant dining room with premium hospitality crockery and tableware" style="border-radius: 16px; width: 100%; height: 450px; object-fit: cover; box-shadow: var(--shadow-lg);">
+         </div>
+       </div>
+     </div>
+   </section>
+
+   <!-- Best Sellers -->
+   <section id="best-sellers" class="section">
+     <div class="container">
+       <div class="section-divider">
+         <h2 class="section-divider__title heading-lg">Best Sellers</h2>
+         <p class="section-divider__subtitle text-lead">
+           Our most loved pieces, chosen by discerning customers worldwide
+         </p>
+       </div>
+
+        <div class="product-grid mt-xl">
+          <div class="product-card animate--fade-in-up">
+            <div class="product-card__image">
+              <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=1200&q=80" alt="Ivory porcelain dinner plate from premium ceramic dinnerware collection">
+             <span class="product-card__badge">Best Seller</span>
+             <div class="product-card__actions">
+               <button class="product-card__btn" aria-label="Add to wishlist">
+                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+               </button>
+               <button class="product-card__btn" aria-label="Quick view">
+                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+               </button>
+             </div>
+           </div>
+           <div class="product-card__info">
+             <p class="product-card__category">Dinnerware</p>
+             <h3 class="product-card__name">Ivory Porcelain Dinner Plate</h3>
+             <p class="product-card__price">$45.00</p>
+           </div>
+         </div>
+
+          <div class="product-card animate--fade-in-up" style="animation-delay: 0.1s;">
+            <div class="product-card__image">
+              <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=1200&q=80" alt="Gold rimmed ceramic soup bowl from elegant serveware collection">
+             <span class="product-card__badge">Best Seller</span>
+             <div class="product-card__actions">
+               <button class="product-card__btn" aria-label="Add to wishlist">
+                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+               </button>
+               <button class="product-card__btn" aria-label="Quick view">
+                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+               </button>
+             </div>
+           </div>
+           <div class="product-card__info">
+             <p class="product-card__category">Serveware</p>
+             <h3 class="product-card__name">Gold Rimmed Soup Bowl Set</h3>
+             <p class="product-card__price">$85.00</p>
+           </div>
+         </div>
+
+          <div class="product-card animate--fade-in-up" style="animation-delay: 0.2s;">
+            <div class="product-card__image">
+              <img src="https://images.unsplash.com/photo-1516684669134-de6f7c473a2a?auto=format&fit=crop&w=1200&q=80" alt="Large ceramic serving platter from professional serveware supplier collection">
+             <div class="product-card__actions">
+               <button class="product-card__btn" aria-label="Add to wishlist">
+                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+               </button>
+               <button class="product-card__btn" aria-label="Quick view">
+                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+               </button>
+             </div>
+           </div>
+           <div class="product-card__info">
+             <p class="product-card__category">Hospitality</p>
+             <h3 class="product-card__name">Ceramic Serving Platter</h3>
+             <p class="product-card__price">$125.00</p>
+           </div>
+         </div>
+
+          <div class="product-card animate--fade-in-up" style="animation-delay: 0.3s;">
+            <div class="product-card__image">
+              <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=1200&q=80" alt="Minimalist tea set from modern dinnerware and serveware collection">
+             <span class="product-card__badge badge--new">New Arrival</span>
+             <div class="product-card__actions">
+               <button class="product-card__btn" aria-label="Add to wishlist">
+                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+               </button>
+               <button class="product-card__btn" aria-label="Quick view">
+                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+               </button>
+             </div>
+           </div>
+           <div class="product-card__info">
+             <p class="product-card__category">Serveware</p>
+             <h3 class="product-card__name">Minimalist Tea Set</h3>
+             <p class="product-card__price">$165.00</p>
+           </div>
+         </div>
+       </div>
+
+       <div class="text-center mt-xl">
+         <a href="collections.html" class="btn btn--outline btn--large">Browse Full Catalog</a>
+       </div>
+     </div>
+   </section>
+
+   <!-- CTA Section -->
+   <section class="section section--alt">
+     <div class="container text-center">
+       <div class="animate--fade-in-up">
+         <h2 class="heading-lg mb-sm">Ready to Elevate Your Dining Experience?</h2>
+         <p class="text-lead mb-md" style="max-width: 600px; margin: 0 auto;">
+           Discover our curated collections and find the perfect pieces to transform your table into a work of art.
+         </p>
+         <div class="flex justify-center items-center" style="gap: 16px; flex-wrap: wrap;">
+          <a href="collections.html" class="btn btn--primary btn--large">Start Shopping</a>
+         <a href="contact.html" class="btn btn--outline btn--large">Contact Sales Team</a>
+        </div>
+       </div>
+     </div>
+</section>
+
+   <!-- Footer -->
+   <footer class="footer">
+     <div class="container">
+       <div class="footer__grid">
+         <div class="footer__brand">
+           <p class="footer__logo">CROCKERY</p>
+           <p class="footer__tagline">
+             Crafting timeless tableware that elevates everyday dining into extraordinary experiences.
+           </p>
+           <div class="footer__social">
+             <a href="#" class="footer__social-link" aria-label="Instagram">
+               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+             </a>
+             <a href="#" class="footer__social-link" aria-label="Pinterest">
+               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.25 2.64 7.87 6.35 9.34-.09-.78-.17-1.98.04-2.84.19-.78 1.22-5.18 1.22-5.18s-.31-.62-.31-1.54c0-1.44.84-2.52 1.88-2.52.89 0 1.32.67 1.32 1.46 0 .89-.57 2.32-.86 3.61-.25 1.1.52 1.99 1.54 1.99 1.85 0 3.27-1.95 3.27-4.77 0-2.49-1.79-4.24-4.34-4.24-2.95 0-4.68 2.21-4.68 4.5 0 .89.34 1.85.76 2.37.08.1.1.18.07.28-.08.31-.26 1.03-.29 1.17-.05.19-.16.23-.36.14-1.4-.64-2.27-2.66-2.27-4.29 0-3.53 2.57-6.77 7.4-6.77 3.87 0 6.88 2.76 6.88 6.45 0 3.84-2.42 6.94-5.78 6.94-1.13 0-2.19-.58-2.55-1.27l-.69 2.62c-.25.98-.94 2.21-1.4 2.96 1.04.32 2.14.49 3.28.49 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+             </a>
+             <a href="#" class="footer__social-link" aria-label="Facebook">
+               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+             </a>
+           </div>
+         </div>
+
+         <div class="footer__col">
+           <h4 class="footer__title">Shop</h4>
+           <ul class="footer__links">
+             <li><a href="dinnerware.html">Dinnerware</a></li>
+             <li><a href="serveware.html">Serveware</a></li>
+             <li><a href="hospitality.html">Hospitality</a></li>
+             <li><a href="collections.html">All Collections</a></li>
+           </ul>
+         </div>
+
+         <div class="footer__col">
+           <h4 class="footer__title">Company</h4>
+           <ul class="footer__links">
+             <li><a href="about.html">About Us</a></li>
+             <li><a href="#">Careers</a></li>
+             <li><a href="#">Press</a></li>
+             <li><a href="contact.html">Contact</a></li>
+           </ul>
+         </div>
+
+         <div class="footer__col">
+           <h4 class="footer__title">Support</h4>
+           <ul class="footer__links">
+             <li><a href="#">Shipping & Returns</a></li>
+             <li><a href="#">Care Guidelines</a></li>
+             <li><a href="#">FAQ</a></li>
+             <li><a href="#">Track Order</a></li>
+           </ul>
+         </div>
+       </div>
+
+       <div class="footer__bottom">
+         <p class="footer__copyright">&copy; 2025 Crockery. All rights reserved. Crafted with love.</p>
+         <div class="footer__legal">
+           <a href="#">Privacy Policy</a>
+           <a href="#">Terms of Service</a>
+           <a href="#">Cookie Settings</a>
+         </div>
+       </div>
+     </div>
+   </footer>
+
+   <!-- JavaScript -->
+   <script src="script.js"></script>
+</body>
+</html>
